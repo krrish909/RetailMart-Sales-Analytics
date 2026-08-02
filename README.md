@@ -25,6 +25,9 @@ RetailMart requires a consolidated analytical solution to understand:
 The objective is to transform multiple operational datasets into actionable business insights.
 
 ---
+## Dashboard Preview
+
+![RetailMart Executive Overview](screenshots/01_Executive_Overview.png)
 
 ## Project Workflow
 
