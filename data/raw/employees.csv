@@ -1,0 +1,21 @@
+Employee_ID,Employee_Name,Region,Manager
+E001,Employee 1,South,Manager D
+E002,Employee 2,North,Manager B
+E003,Employee 3,South,Manager C
+E004,Employee 4,South,Manager A
+E005,Employee 5,North,Manager B
+E006,Employee 6,East,Manager C
+E007,Employee 7,West,Manager A
+E008,Employee 8,West,Manager C
+E009,Employee 9,West,Manager C
+E010,Employee 10,West,Manager D
+E011,Employee 11,North,Manager A
+E012,Employee 12,West,Manager C
+E013,Employee 13,East,Manager A
+E014,Employee 14,North,Manager B
+E015,Employee 15,North,Manager C
+E016,Employee 16,North,Manager B
+E017,Employee 17,West,Manager D
+E018,Employee 18,East,Manager B
+E019,Employee 19,West,Manager D
+E020,Employee 20,North,Manager D

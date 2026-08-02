@@ -1,0 +1,101 @@
+Customer_ID,Customer_Name,Gender,Age,City,State,Region,Join_Date,Segment
+C001,Customer 1,Female,47,Ahmedabad,Maharashtra,West,2024-06-07,Regular
+C002,Customer 2,Male,23,Hyderabad,Tamil Nadu,South,2026-02-04,Premium
+C003,Customer 3,Male,57,Ahmedabad,Telangana,South,2025-05-29,VIP
+C004,Customer 4,Male,52,Bengaluru,Karnataka,South,2026-05-21,Regular
+C005,Customer 5,Male,35,Kolkata,Telangana,South,2024-05-02,VIP
+C006,Customer 6,Male,59,Bengaluru,Karnataka,South,2025-03-05,VIP
+C007,Customer 7,Female,36,Mumbai,Delhi,North,2025-11-16,VIP
+C008,Customer 8,Male,36,Kolkata,Tamil Nadu,South,2024-05-14,VIP
+C009,Customer 9,Female,40,Bengaluru,Tamil Nadu,South,2024-01-10,Premium
+C010,Customer 10,Male,24,Mumbai,Delhi,North,2025-06-02,Premium
+C011,Customer 11,Female,24,Mumbai,Karnataka,South,2025-01-13,Premium
+C012,Customer 12,Female,54,Pune,Karnataka,South,2025-09-18,VIP
+C013,Customer 13,Male,55,Pune,Delhi,North,2025-11-10,Regular
+C014,Customer 14,Female,27,Bengaluru,Karnataka,South,2026-01-30,VIP
+C015,Customer 15,Female,38,Mumbai,Karnataka,South,2026-01-04,Premium
+C016,Customer 16,Female,52,Ahmedabad,Karnataka,South,2024-09-14,Regular
+C017,Customer 17,Female,37,Hyderabad,Telangana,South,2024-01-04,Premium
+C018,Customer 18,Female,30,Ahmedabad,Karnataka,South,2025-07-18,VIP
+C019,Customer 19,Male,27,Bengaluru,Maharashtra,West,2025-12-08,Regular
+C020,Customer 20,Male,43,Chennai,Delhi,North,2025-03-16,Regular
+C021,Customer 21,Female,43,Hyderabad,Telangana,South,2025-01-01,Regular
+C022,Customer 22,Male,42,Kolkata,Karnataka,South,2025-09-27,VIP
+C023,Customer 23,Male,30,Chennai,Karnataka,South,2025-02-26,Regular
+C024,Customer 24,Female,46,Mumbai,Karnataka,South,2024-09-30,Regular
+C025,Customer 25,Female,22,Ahmedabad,Telangana,South,2024-08-15,Regular
+C026,Customer 26,Female,39,Mumbai,Maharashtra,West,2024-08-16,Regular
+C027,Customer 27,Female,41,Pune,Karnataka,South,2026-06-04,Regular
+C028,Customer 28,Female,52,Kolkata,Tamil Nadu,South,2025-11-26,VIP
+C029,Customer 29,Male,27,Pune,Tamil Nadu,South,2024-07-01,VIP
+C030,Customer 30,Male,26,Kolkata,Tamil Nadu,South,2024-12-19,VIP
+C031,Customer 31,Female,58,Bengaluru,Tamil Nadu,South,2025-01-29,VIP
+C032,Customer 32,Female,22,Kolkata,Karnataka,South,2024-01-02,VIP
+C033,Customer 33,Male,43,Kolkata,Delhi,North,2024-03-12,VIP
+C034,Customer 34,Female,27,Pune,Tamil Nadu,South,2025-06-03,Premium
+C035,Customer 35,Female,45,Pune,Maharashtra,West,2025-07-21,Regular
+C036,Customer 36,Female,44,Chennai,Karnataka,South,2025-09-22,VIP
+C037,Customer 37,Female,55,Hyderabad,Tamil Nadu,South,2024-11-07,Premium
+C038,Customer 38,Female,57,Delhi,Karnataka,South,2025-04-21,Premium
+C039,Customer 39,Male,52,Ahmedabad,Maharashtra,West,2026-03-23,VIP
+C040,Customer 40,Male,38,Delhi,Karnataka,South,2024-04-05,Regular
+C041,Customer 41,Male,32,Chennai,Tamil Nadu,South,2024-01-26,Regular
+C042,Customer 42,Female,59,Bengaluru,Karnataka,South,2025-04-11,Premium
+C043,Customer 43,Male,44,Ahmedabad,Delhi,North,2025-02-13,Regular
+C044,Customer 44,Male,26,Kolkata,Karnataka,South,2024-08-12,Regular
+C045,Customer 45,Female,23,Mumbai,Delhi,North,2026-05-18,Regular
+C046,Customer 46,Male,49,Delhi,Maharashtra,West,2026-02-12,Premium
+C047,Customer 47,Female,55,Ahmedabad,Delhi,North,2024-06-11,VIP
+C048,Customer 48,Female,36,Mumbai,Maharashtra,West,2026-05-10,VIP
+C049,Customer 49,Female,60,Mumbai,Tamil Nadu,South,2024-10-08,Premium
+C050,Customer 50,Female,35,Pune,Telangana,South,2024-12-09,Premium
+C051,Customer 51,Male,28,Chennai,Delhi,North,2024-08-24,Premium
+C052,Customer 52,Male,24,Kolkata,Karnataka,South,2025-02-21,Premium
+C053,Customer 53,Female,46,Hyderabad,Delhi,North,2024-07-30,Premium
+C054,Customer 54,Male,56,Kolkata,Maharashtra,West,2025-05-03,Regular
+C055,Customer 55,Female,44,Kolkata,Tamil Nadu,South,2025-07-05,VIP
+C056,Customer 56,Male,51,Mumbai,Delhi,North,2024-10-06,Premium
+C057,Customer 57,Male,44,Delhi,Maharashtra,West,2025-11-15,VIP
+C058,Customer 58,Male,49,Chennai,Maharashtra,West,2025-09-29,VIP
+C059,Customer 59,Female,57,Hyderabad,Telangana,South,2024-03-26,VIP
+C060,Customer 60,Male,49,Chennai,Maharashtra,West,2024-02-21,Premium
+C061,Customer 61,Female,33,Ahmedabad,Maharashtra,West,2024-11-30,Premium
+C062,Customer 62,Female,46,Pune,Maharashtra,West,2026-05-04,Regular
+C063,Customer 63,Male,54,Hyderabad,Maharashtra,West,2024-12-24,Regular
+C064,Customer 64,Male,21,Mumbai,Telangana,South,2024-07-23,Regular
+C065,Customer 65,Male,35,Chennai,Delhi,North,2025-04-29,VIP
+C066,Customer 66,Male,49,Pune,Telangana,South,2026-02-24,Premium
+C067,Customer 67,Male,30,Pune,Karnataka,South,2024-04-20,VIP
+C068,Customer 68,Female,56,Kolkata,Telangana,South,2025-02-10,VIP
+C069,Customer 69,Male,57,Mumbai,Karnataka,South,2024-04-14,VIP
+C070,Customer 70,Male,56,Hyderabad,Tamil Nadu,South,2024-12-21,VIP
+C071,Customer 71,Female,24,Delhi,Maharashtra,West,2024-01-13,Premium
+C072,Customer 72,Male,47,Delhi,Maharashtra,West,2025-10-12,Premium
+C073,Customer 73,Female,31,Pune,Karnataka,South,2025-09-22,VIP
+C074,Customer 74,Female,47,Pune,Maharashtra,West,2024-11-26,Regular
+C075,Customer 75,Female,48,Mumbai,Telangana,South,2026-02-07,Premium
+C076,Customer 76,Female,41,Hyderabad,Delhi,North,2025-05-21,Premium
+C077,Customer 77,Female,33,Delhi,Karnataka,South,2026-03-27,Premium
+C078,Customer 78,Female,58,Pune,Tamil Nadu,South,2025-07-23,Regular
+C079,Customer 79,Male,25,Mumbai,Delhi,North,2026-01-07,Premium
+C080,Customer 80,Male,50,Ahmedabad,Maharashtra,West,2025-04-03,Regular
+C081,Customer 81,Female,34,Kolkata,Telangana,South,2025-12-09,Regular
+C082,Customer 82,Female,50,Delhi,Tamil Nadu,South,2025-03-11,VIP
+C083,Customer 83,Female,42,Ahmedabad,Delhi,North,2024-10-04,Premium
+C084,Customer 84,Male,27,Mumbai,Tamil Nadu,South,2024-11-19,Regular
+C085,Customer 85,Male,32,Mumbai,Delhi,North,2026-01-26,Premium
+C086,Customer 86,Female,26,Mumbai,Tamil Nadu,South,2024-10-30,Regular
+C087,Customer 87,Male,39,Hyderabad,Tamil Nadu,South,2025-12-26,VIP
+C088,Customer 88,Female,22,Hyderabad,Karnataka,South,2025-07-20,Premium
+C089,Customer 89,Female,26,Hyderabad,Karnataka,South,2025-08-10,Premium
+C090,Customer 90,Female,48,Delhi,Maharashtra,West,2024-07-07,Regular
+C091,Customer 91,Female,27,Bengaluru,Tamil Nadu,South,2025-02-14,Premium
+C092,Customer 92,Male,29,Chennai,Telangana,South,2026-04-10,VIP
+C093,Customer 93,Male,35,Bengaluru,Tamil Nadu,South,2025-07-25,Premium
+C094,Customer 94,Male,53,Kolkata,Delhi,North,2025-04-06,Premium
+C095,Customer 95,Female,39,Hyderabad,Tamil Nadu,South,2025-09-16,VIP
+C096,Customer 96,Male,60,Mumbai,Telangana,South,2024-09-27,VIP
+C097,Customer 97,Male,35,Chennai,Telangana,South,2025-07-19,Regular
+C098,Customer 98,Male,46,Ahmedabad,Karnataka,South,2025-12-06,VIP
+C099,Customer 99,Female,22,Mumbai,Maharashtra,West,2024-10-22,VIP
+C100,Customer 100,Female,24,Mumbai,Tamil Nadu,South,2024-09-27,VIP

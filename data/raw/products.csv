@@ -1,0 +1,41 @@
+Product_ID,Product_Name,Category,Sub_Category,Brand,Cost_Price,Selling_Price,Supplier_ID
+P001,Product 1,Networking,Router,Cisco,10689,12448,S007
+P002,Product 2,Networking,Switch,TP-Link,6838,8258,S013
+P003,Product 3,Furniture,Cabinet,Nilkamal,3347,4414,S002
+P004,Product 4,Furniture,Bookshelf,Cello,36678,43571,S010
+P005,Product 5,Electronics,Laptop,Sony,13101,17180,S013
+P006,Product 6,Accessories,Keyboard,Dell,19465,27164,S007
+P007,Product 7,Networking,Access Point,D-Link,18717,23134,S006
+P008,Product 8,Electronics,Keyboard,Lenovo,14230,18513,S009
+P009,Product 9,Storage,SSD,Seagate,16543,19008,S011
+P010,Product 10,Electronics,Monitor,Sony,21752,29427,S013
+P011,Product 11,Electronics,Headphones,HP,21173,25838,S004
+P012,Product 12,Storage,External HDD,SanDisk,43454,54307,S003
+P013,Product 13,Furniture,Chair,IKEA,16662,22052,S015
+P014,Product 14,Accessories,Keyboard,HP,38742,47258,S002
+P015,Product 15,Accessories,Webcam,Dell,3587,4872,S013
+P016,Product 16,Storage,External HDD,SanDisk,28166,36022,S009
+P017,Product 17,Electronics,Laptop,Dell,16976,23619,S011
+P018,Product 18,Networking,Switch,TP-Link,35690,47298,S007
+P019,Product 19,Networking,Access Point,D-Link,10865,13430,S009
+P020,Product 20,Networking,Modem,Netgear,7473,10171,S003
+P021,Product 21,Furniture,Chair,IKEA,25004,33224,S010
+P022,Product 22,Electronics,Monitor,Dell,21743,27104,S004
+P023,Product 23,Furniture,Cabinet,Nilkamal,4296,5036,S012
+P024,Product 24,Furniture,Bookshelf,Cello,32349,43503,S003
+P025,Product 25,Furniture,Chair,IKEA,43737,54346,S009
+P026,Product 26,Accessories,Keyboard,HP,40253,49388,S012
+P027,Product 27,Networking,Access Point,D-Link,20928,25525,S002
+P028,Product 28,Networking,Modem,Netgear,16746,19549,S010
+P029,Product 29,Electronics,Laptop,Samsung,14932,16457,S015
+P030,Product 30,Electronics,Monitor,Sony,2558,3473,S005
+P031,Product 31,Furniture,Cabinet,Nilkamal,44342,55233,S004
+P032,Product 32,Accessories,Headset,HP,31496,42275,S011
+P033,Product 33,Storage,SSD,Seagate,28749,34679,S011
+P034,Product 34,Electronics,Monitor,Samsung,43324,60447,S012
+P035,Product 35,Electronics,Headphones,Sony,22736,30470,S004
+P036,Product 36,Storage,External HDD,SanDisk,35646,44007,S008
+P037,Product 37,Electronics,Laptop,Dell,16871,22984,S001
+P038,Product 38,Electronics,Monitor,Lenovo,43238,60523,S003
+P039,Product 39,Accessories,Webcam,Dell,27134,33800,S015
+P040,Product 40,Electronics,Keyboard,Sony,4342,4990,S015
