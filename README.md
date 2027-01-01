@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-RetailMart Sales Analytics is an end-to-end data analytics project designed to simulate the work of a Data Analyst in a retail organization.
+RetailMart Sales Analytics  is  an  end-to-end  data  analytics  project  designed to simulate the work of a Data Analyst in a retail organization.
 
 The project transforms raw retail data into business-ready insights using **Python (Pandas), PostgreSQL, SQL, and Power BI**.
 
