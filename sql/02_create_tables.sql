@@ -18,6 +18,8 @@ CREATE TABLE orders (
     Quarter INT
 );
 
+
+
 -- Create the Customers Table
 CREATE TABLE customers (
     Customer_ID VARCHAR(10),
